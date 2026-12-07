@@ -1,6 +1,8 @@
-# Express TypeScript Starter
+# Express Core Kit
 
-Build a REST API with Express.js 5, strict TypeScript, and PostgreSQL. Start with a health-checked API and a migration workflow, then add your own routes and data model. Install the optional authentication module if your application needs user accounts.
+Start with a lightweight API and add authentication when you need it.
+
+Express Core Kit is an Express.js 5 and TypeScript starter with PostgreSQL, Zod validation, security middleware, and optional JWT authentication.
 
 ## Features
 
@@ -24,7 +26,7 @@ Build a REST API with Express.js 5, strict TypeScript, and PostgreSQL. Start wit
 
 Install Node.js 24 or later with npm, Git, and Docker with the Compose plugin. Start Docker before running the database commands.
 
-1. Open the [template repository](https://github.com/a-ghuneim/express-typescript-starter) on GitHub. Select **Use this template**, then **Create a new repository**. Choose an owner and name for your application and create the repository.
+1. Open the [template repository](https://github.com/a-ghuneim/express-core-kit) on GitHub. Select **Use this template**, then **Create a new repository**. Choose an owner and name for your application and create the repository.
 2. Replace `YOUR-ACCOUNT` and `my-api` with your new repository's owner and name, then run:
 
    ```sh
@@ -106,6 +108,6 @@ npm run build
 npm start
 ```
 
-Run `npm test` with Docker running. It compiles the API and uses disposable PostgreSQL containers with their own configuration. After you install authentication, the same command also runs the auth suite. Import the health endpoints into Postman to try them manually. [Postman collection](postman/Express%20TypeScript%20Starter.postman_collection.json)
+Run `npm test` with Docker running. It compiles the API and uses disposable PostgreSQL containers with their own configuration. After you install authentication, the same command also runs the auth suite. Import the health endpoints into Postman to try them manually. [Postman collection](postman/Express%20Core%20Kit.postman_collection.json)
 
 For the compiled server, run `npm run build` and then `npm start` with your environment configured.
